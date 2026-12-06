@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="theme-color" content="#F48FB1" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Undangan Pernikahan Ayu Nawwirol Istiqomah, S.H. & Ahmad Romadhani, S.Kom., M.Kom.</title>
+
+  <meta property="og:title" content="Undangan Pernikahan Ayu & Romadhani - Jumat, 28 Mei 2027">
+  <meta property="og:description"
+    content="Undangan Pernikahan Ayu Nawwirol Istiqomah, S.H. & Ahmad Romadhani, S.Kom., M.Kom. - Akad & Resepsi Jumat, 28 Mei 2027">
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:image" content="image/samantha-gades-x40Q9jrEVT0-unsplash.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Bulma Version 0.8.x-->
+  <link rel="stylesheet" href="https://unpkg.com/bulma@0.8.0/css/bulma.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/bulma-tooltip@0.1.5/dist/bulma-tooltip.min.css" />
+  <link rel="stylesheet" type="text/css" href="css/menikah.css" />
+  <link rel="stylesheet" type="text/css" href="css/jquery.countdown.css" />
+
+  <!-- Custom Override Theme: Soft Pastel Pink & White -->
+  <style>
+    :root {
+      --pink-pastel-1: #FCE4EC;
+      --pink-pastel-2: #F8BBD0;
+      --pink-button: #EC407A;
+      --pink-text-dark: #880E4F;
+      --white-pure: #FFFFFF;
+    }
+
+    /* Hero & Header Overlay Soft Pink */
+    .header-wrapper .hero {
+      background: linear-gradient(rgba(252, 228, 236, 0.86), rgba(248, 187, 208, 0.90)), url('image/samantha-gades-x40Q9jrEVT0-unsplash.jpg') no-repeat center center fixed !important;
+      background-size: cover !important;
+    }
+
+    .hero .title,
+    .hero .subtitle,
+    .hero .tempatwaktu,
+    ul#hitungmundur li span,
+    ul#hitungmundur li p,
+    ul#hitungmundur li.separator {
+      color: var(--pink-text-dark) !important;
+    }
+
+    /* Kotak Nama Tamu Undangan */
+    .guest-box {
+      display: inline-block;
+      margin-top: 1.5rem;
+      padding: 0.85rem 1.75rem;
+      border: 1.5px solid var(--pink-button);
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(4px);
+      color: var(--pink-text-dark);
+    }
+
+    .guest-box small {
+      display: block;
+      font-size: 0.85rem;
+      opacity: 0.85;
+      margin-bottom: 0.25rem;
+    }
+
+    .guest-box strong {
+      font-size: 1.2rem;
+      color: var(--pink-text-dark);
+      letter-spacing: 0.5px;
+    }
+
+    /* Menu Navigasi */
+    .hero-foot--wrapper {
+      background-color: var(--pink-pastel-2) !important;
+      border-top: 1px solid rgba(136, 14, 79, 0.15) !important;
+    }
+
+    .hero-menu-desktop ul li a {
+      color: var(--pink-text-dark) !important;
+      font-weight: 600 !important;
+    }
+
+    .hero-menu-desktop ul li.is-active a,
+    .hero-menu-desktop ul li a:hover {
+      color: var(--pink-button) !important;
+      border-bottom: 2px solid var(--pink-button) !important;
+    }
+
+    /* Section Terang (Putih) */
+    .section-light {
+      background-color: var(--white-pure) !important;
+      color: var(--pink-text-dark) !important;
+    }
+
+    .section-light .section-title,
+    .section-light .nama-lengkap,
+    .section-light .ampersand,
+    .section-light .bodytext {
+      color: var(--pink-text-dark) !important;
+    }
+
+    /* Section Pink Muda */
+    .section-dark {
+      background-color: var(--pink-pastel-1) !important;
+      color: var(--pink-text-dark) !important;
+    }
+
+    .section-darker {
+      background-color: var(--pink-pastel-2) !important;
+      color: var(--pink-text-dark) !important;
+    }
+
+    .section-dark .section-title,
+    .section-darker .section-title,
+    .section-dark .waktu,
+    .section-darker .tempat,
+    .section-darker .tempat strong,
+    .section-dark .subtitle,
+    .section-dark strong,
+    .section-dark a.instagram {
+      color: var(--pink-text-dark) !important;
+    }
+
+    /* Tombol CTA & WhatsApp */
+    .btn-cta,
+    .btn-whatsapp {
+      background-color: var(--pink-button) !important;
+      color: var(--white-pure) !important;
+      border: 2px solid var(--pink-button) !important;
+      font-weight: 600 !important;
+      transition: all 0.3s ease !important;
+      margin: 0.35rem !important;
+    }
+
+    .btn-cta:hover,
+    .btn-whatsapp:hover {
+      background-color: var(--white-pure) !important;
+      color: var(--pink-button) !important;
+    }
+
+    /* Kotak QR Code Lokasi */
+    .qr-location-box {
+      background-color: var(--white-pure);
+      border: 2px solid var(--pink-button);
+      border-radius: 16px;
+      padding: 1.25rem;
+      display: inline-block;
+      margin-top: 1.5rem;
+      box-shadow: 0 8px 20px rgba(136, 14, 79, 0.12);
+    }
+
+    .qr-location-box img {
+      width: 170px;
+      height: 170px;
+      object-fit: contain;
+      display: block;
+      margin: 0 auto 0.6rem auto;
+      border-radius: 8px;
+    }
+
+    .qr-location-box span {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--pink-text-dark);
+    }
+
+    /* Kartu Amplop Digital (DANA) */
+    .gift-card {
+      background-color: var(--pink-pastel-1);
+      border: 2px solid var(--pink-pastel-2);
+      border-radius: 16px;
+      padding: 2rem 1.5rem;
+      max-width: 420px;
+      margin: 0 auto;
+      box-shadow: 0 10px 25px rgba(236, 64, 122, 0.12);
+    }
+
+    .gift-badge {
+      display: inline-block;
+      background-color: #118EEA;
+      color: #FFFFFF;
+      font-weight: 700;
+      padding: 4px 18px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      letter-spacing: 0.5px;
+      margin-bottom: 0.75rem;
+    }
+
+    .gift-number {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--pink-text-dark);
+      letter-spacing: 1px;
+      margin: 0.5rem 0;
+    }
+
+    .gift-owner {
+      font-size: 1rem;
+      color: #5C1A3B;
+      margin-bottom: 1.25rem;
+    }
+
+    .btn-copy-pink {
+      background-color: var(--pink-button) !important;
+      color: var(--white-pure) !important;
+      border: 2px solid var(--pink-button) !important;
+      font-weight: 600 !important;
+      border-radius: 8px !important;
+      transition: all 0.3s ease !important;
+    }
+
+    .btn-copy-pink:hover {
+      background-color: var(--white-pure) !important;
+      color: var(--pink-button) !important;
+    }
+
+    /* Floating Music Button */
+    .btn-music-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background-color: var(--pink-button);
+      color: var(--white-pure);
+      border: 2px solid var(--white-pure);
+      box-shadow: 0 4px 14px rgba(136, 14, 79, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 9999;
+      transition: transform 0.3s ease;
+    }
+
+    .btn-music-float:hover {
+      transform: scale(1.08);
+    }
+
+    .btn-music-float.playing {
+      animation: spinMusic 4s linear infinite;
+    }
+
+    @keyframes spinMusic {
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+
+    /* Footer */
+    .footer {
+      background-color: var(--pink-pastel-2) !important;
+      color: var(--pink-text-dark) !important;
+    }
+
+    .footer p {
+      color: var(--pink-text-dark) !important;
+      font-weight: 600;
+    }
+
+    /* Preloader */
+    .preloader-wrapper {
+      background-color: var(--pink-pastel-1) !important;
+    }
+  </style>
+
+  <script src="https://kit.fontawesome.com/2828f7885a.js"
+    integrity="sha384-WAsFbnLEQcpCk8lM1UTWesAf5rGTCvb2Y+8LvyjAAcxK1c3s5c0L+SYOgxvc6PWG"
+    crossorigin="anonymous"></script>
+  <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
+  <script src="js/jquery.coundown.js"></script>
+  <link rel="icon" type="image/png" href="image/favicon.png" />
+</head>
+
+<body>
+
+  <!-- Audio Backsound Arabic -->
+  <audio id="bg-music" loop preload="auto">
+    <source src="audio/backsound.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Tombol Musik Melayang -->
+  <button type="button" id="music-toggle" class="btn-music-float" onclick="toggleMusic()"
+    aria-label="Putar atau Jeda Musik" title="Putar / Jeda Musik">
+    <i id="music-icon" class="fas fa-play"></i>
+  </button>
+
+  <!-- Begin Preloader -->
+  <div class="preloader-wrapper">
+    <div class="preloader">
+      <img src="image/favicon.png" alt="Flower" />
+    </div>
+  </div>
+  <!-- End Preloader-->
+
+  <!-- Begin Header -->
+  <div class="header-wrapper" id="home">
+    <!-- Begin Hero -->
+    <section class="hero is-large">
+      <!-- Begin Mobile Nav -->
+      <nav class="navbar is-transparent is-hidden-desktop">
+        <div class="navbar-brand is-fixed-top">
+          <div class="navbar-burger burger" data-target="mobile-nav">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+        <div id="mobile-nav" class="navbar-menu">
+          <div class="navbar-end">
+            <div class="navbar-item">
+              <a class="navbar-item" href="#Waktu">Waktu</a>
+            </div>
+            <div class="navbar-item">
+              <a class="navbar-item" href="#lokasi">Lokasi</a>
+            </div>
+            <div class="navbar-item">
+              <a class="navbar-item" href="#amplop-digital">Amplop Digital</a>
+            </div>
+            <div class="navbar-item">
+              <a class="navbar-item" href="#rsvp">RSVP</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+      <!-- End Mobile Nav -->
+
+      <!-- Begin Hero Content-->
+      <div class="hero-body">
+        <div class="container has-text-centered">
+          <h1 class="subtitle">Undangan Pernikahan</h1>
+          <h2 class="title">Ayu & Romadhani</h2>
+          <h4 class="subtitle tempatwaktu">
+            Akad & Resepsi: Jumat, 28 Mei 2027
+            <br />
+            Kediaman Mempelai Wanita
+            <br />
+            Jeruk Sok-Sok, Ds. Masjid RT.009/RW.006, Kec. Binakal, Kab. Bondowoso, Jawa Timur
+          </h4>
+
+          <!-- Kotak Nama Tamu Dinamis (?to=Nama+Tamu) -->
+          <div class="guest-box">
+            <small>Kepada Yth. Bapak/Ibu/Saudara/i:</small>
+            <strong id="nama-tamu">Tamu Undangan</strong>
+          </div>
+        </div>
+
+        <!-- Start Countdown -->
+        <div>
+          <ul id="hitungmundur">
+            <li><span class="days">00</span>
+              <p class="days_text">Hari</p>
+            </li>
+            <li class="separator">:</li>
+            <li><span class="hours">00</span>
+              <p class="hours_text">Jam</p>
+            </li>
+            <li class="separator">:</li>
+            <li><span class="minutes">00</span>
+              <p class="minutes_text">Menit</p>
+            </li>
+            <li class="separator">:</li>
+            <li><span class="seconds">00</span>
+              <p class="seconds_text">Detik</p>
+            </li>
+          </ul>
+          <div class="spasi"></div>
+          <script type="text/javascript">
+            // Format Countdown: MM/DD/YYYY HH:MM:SS (28 Mei 2027)
+            var harih = '05/28/2027 08:00:00';
+
+            $('#hitungmundur').countdown({
+              date: harih,
+              offset: +7,
+              day: 'Hari',
+              days: 'Hari'
+            }, function () {
+              alert('Hari Bahagia Telah Tiba!');
+            });
+          </script>
+        </div>
+        <!-- End Countdown -->
+      </div>
+      <!-- End Hero Content-->
+
+      <!-- Begin Hero Menu -->
+      <div class="hero-foot">
+        <div class="hero-foot--wrapper">
+          <div class="columns">
+            <div class="column is-12 hero-menu-desktop has-text-centered">
+              <ul>
+                <li class="is-active">
+                  <a href="#home">Home</a>
+                </li>
+                <li>
+                  <a href="#Waktu">Waktu</a>
+                </li>
+                <li>
+                  <a href="#lokasi">Lokasi</a>
+                </li>
+                <li>
+                  <a href="#amplop-digital">Amplop Digital</a>
+                </li>
+                <li>
+                  <a href="#rsvp">RSVP</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- End Hero Menu -->
+    </section>
+    <!-- End Hero -->
+  </div>
+  <!-- End Header -->
+
+  <!-- Begin Main Content -->
+  <div class="main-content">
+    <!-- Begin regular-section-->
+    <section class="section-light no-padding-top regular-section has-text-centered has-vertically-aligned-content"
+      id="regular-section">
+      <div data-aos="fade-up" data-aos-easing="linear">
+        <img src="image/bismillah.png" class="bismillah has-text-centered" alt="Bismillahirrahmaanirrahiim">
+      </div>
+
+      <p class="bodytext" data-aos="fade-up" data-aos-easing="linear">
+        Assalamu'alaikum Warahmatullahi Wabarakatuh.
+        <br />
+        Dengan memohon rahmat dan ridha Allah SWT,
+        <br />
+        kami bermaksud mengundang Bapak/Ibu/Saudara/Saudari pada acara pernikahan kami
+      </p>
+
+      <span class="space40px"></span>
+      <span class="space40px"></span>
+
+      <div data-aos="fade-up" data-aos-easing="linear">
+        <div class="nama-lengkap">
+          Ayu Nawwirol Istiqomah, S.H.
+        </div>
+        <div class="ampersand">&</div>
+        <div class="nama-lengkap">
+          Ahmad Romadhani, S.Kom., M.Kom.
+        </div>
+      </div>
+
+      <span class="space40px"></span>
+      <div data-aos="fade-up" data-aos-easing="linear">
+        <img src="image/divider-leaves.png" class="divider has-text-centered" alt="~~~">
+      </div>
+      <span class="space40px"></span>
+      <span class="space40px"></span>
+    </section>
+    <!-- End regular-section-->
+
+    <!-- Begin Waktu Section -->
+    <section class="section-dark" id="Waktu">
+      <div class="container">
+        <div class="column is-12 regular-section" data-aos="fade-up" data-aos-easing="linear">
+          <h1 class="title has-text-centered section-title">Waktu Pelaksanaan</h1>
+        </div>
+        <div class="columns is-multiline" data-aos="fade-up" data-aos-easing="linear">
+          <div class="column is-4 has-vertically-aligned-content">
+            <div class="waktu tanggal-hari has-text-centered">Jumat</div>
+            <div class="waktu tanggal-angka has-text-centered">28</div>
+            <div class="waktu tanggal-bulan has-text-centered">Mei 2027</div>
+          </div>
+
+          <div class="column is-4 has-vertically-aligned-content">
+            <p class="waktu is-larger has-text-centered">
+              Akad Nikah:
+              <br>
+              <strong>Jumat, 28 Mei 2027</strong>
+              <br>
+              <span>08.00 WIB - Selesai</span>
+            </p>
+          </div>
+
+          <div class="column is-4 has-vertically-aligned-content">
+            <h1 class="waktu is-larger has-text-centered">
+              Resepsi:
+              <br>
+              <strong>Jumat, 28 Mei 2027</strong>
+              <br>
+              <span>13.00 WIB - Selesai</span>
+            </h1>
+          </div>
+        </div>
+      </div>
+
+      <div class="space40px"></div>
+      <div class="main-content has-text-centered" data-aos="fade-up" data-aos-easing="linear">
+        <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Pernikahan+Ayu+%26+Romadhani&dates=20270528T010000Z/20270528T080000Z&details=Akad+dan+Resepsi+Pernikahan+Ayu+Nawwirol+Istiqomah,+S.H.+%26+Ahmad+Romadhani,+S.Kom.,+M.Kom.&location=Jeruk+Sok-Sok,+Ds.+Masjid+RT.009/RW.006,+Kec.+Binakal,+Kab.+Bondowoso,+Jawa+Timur"
+          target="_blank" class="button has-tooltip btn-cta" data-tooltip="Simpan ke Google Calendar"
+          data-aos="zoom-in">
+          <i class="far fa-calendar-plus"></i>
+            Google Calendar
+        </a>
+      </div>
+    </section>
+    <!-- End Waktu Content -->
+
+    <!-- Begin Lokasi Section -->
+    <section class="section-darker" id="lokasi">
+      <div class="container">
+        <div class="column is-12 regular-section" data-aos="fade-up" data-aos-easing="linear">
+          <h1 class="title has-text-centered section-title">Lokasi</h1>
+          <p class="tempat is-larger has-text-centered">
+            <strong>Kediaman Mempelai Wanita (Bpk. Muhammad Idris & Ibu Rotifah)</strong>
+            <br>
+            Jeruk Sok-Sok, Ds. Masjid RT.009/RW.006
+            <br>
+            Kec. Binakal, Kab. Bondowoso, Jawa Timur
+            <br>
+          </p>
+        </div>
+
+        <!-- Embed Peta Area Jeruk Sok-Sok, Binakal, Bondowoso -->
+        <div class="section-map" data-aos="fade-up" data-aos-easing="linear">
+          <iframe
+            src="https://maps.google.com/maps?q=Jeruk+Soksok,+Binakal,+Bondowoso&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            width="100%" height="420" frameborder="0" style="border:0; border-radius: 12px;"
+            allowfullscreen=""></iframe>
+        </div>
+
+        <div class="space40px"></div>
+
+        <!-- Tombol Navigasi & QR Code Lokasi -->
+        <div class="has-text-centered" data-aos="fade-up" data-aos-easing="linear">
+          <a href="https://q.me-qr.com/md27q6np" class="button btn-cta" target="_blank" data-aos="zoom-in">
+            <i class="far fa-directions"></i>
+              Buka Google Maps
+          </a>
+
+          <br />
+
+          <!-- QR Code Otomatis dari Link ME-QR Mempelai Wanita -->
+          <div class="qr-location-box" data-aos="zoom-in">
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=https://q.me-qr.com/md27q6np"
+              alt="QR Code Lokasi Kediaman Mempelai Wanita">
+            <span><i class="fas fa-qrcode"></i> Scan QR untuk Navigasi Peta</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End Lokasi Content -->
+
+    <!-- Begin Amplop Digital (DANA) Section -->
+    <section class="section-light regular-section has-text-centered" id="amplop-digital">
+      <div class="container">
+        <div class="column is-12" data-aos="fade-up" data-aos-easing="linear">
+          <h1 class="title has-text-centered section-title">Amplop Digital</h1>
+          <p class="bodytext" style="max-width: 600px; margin: 0 auto 2rem auto;">
+            Doa restu Bapak/Ibu/Saudara/Saudari merupakan karunia yang sangat berarti bagi kami. Namun bagi yang
+            berhalangan hadir dan ingin memberikan tanda kasih, dapat disalurkan melalui dompet digital berikut:
+          </p>
+
+          <div class="gift-card" data-aos="zoom-in">
+            <span class="gift-badge">DANA</span>
+            <div class="gift-number" id="nomor-dana">081325303283</div>
+            <div class="gift-owner">a.n. <strong>Ayu Nawwirol Istiqomah</strong></div>
+            <button type="button" class="button btn-copy-pink" onclick="salinDana()">
+              <i class="far fa-copy"></i>
+                <span id="teks-tombol-copy">Salin Nomor DANA</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End Amplop Digital Section -->
+
+    <!-- Begin RSVP Content -->
+    <section class="section-dark contact" id="rsvp">
+      <div class="container">
+        <div class="columns is-multiline">
+          <div class="column is-12 prolog">
+            <h1 class="title has-text-centered section-title" data-aos="fade-up" data-aos-easing="linear">Konfirmasi
+              Kehadiran</h1>
+          </div>
+          <div class="column is-12 prolog has-text-centered" data-aos="fade-up" data-aos-easing="linear">
+            <p class="h2 subtitle">
+              Merupakan suatu kehormatan dan kebahagiaan bagi kami
+              <br>
+              apabila Bapak/Ibu/Saudara/Saudari berkenan hadir
+              memberikan doa restu.
+              <br>
+              <br>
+              Jika bisa hadir kami tunggu konfirmasinya.
+              <br>
+              <br>
+              Jika tidak memungkinkan untuk hadir di pernikahan kami, tidak mengapa,
+              <br>
+              semoga bisa berjumpa di lain kesempatan.
+              <br>
+              <br>
+              Wassalamu'alaikum Warahmatullahi Wabarakatuh.
+            </p>
+
+            <a href="https://wa.me/6281325303283?text=Halo%20Ayu,%20saya%20akan%20datang%20di%20acara%20pernikahan"
+              class="button btn-whatsapp" target="_blank" data-aos="zoom-in">
+              <i class="fab fa-whatsapp"></i>
+                Kabari Ayu (CPW)
+            </a>
+
+            <a href="https://wa.me/6281914830190?text=Halo%20Romadhani,%20saya%20akan%20datang%20di%20acara%20pernikahan"
+              class="button btn-whatsapp" target="_blank" data-aos="zoom-in">
+              <i class="fab fa-whatsapp"></i>
+                Kabari Romadhani (CPP)
+            </a>
+
+            <div class="space40px"></div>
+            <div class="space40px"></div>
+            <div data-aos="fade-up" data-aos-easing="linear">
+              <img src="image/divider-leaves.png" class="divider has-text-centered" alt="~~~">
+            </div>
+            <div class="space40px"></div>
+            <p class="h2 subtitle" data-aos="fade-up" data-aos-easing="linear">
+              Kami yang berbahagia,
+              <br>
+              <strong>Ayu Nawwirol Istiqomah, S.H. & Ahmad Romadhani, S.Kom., M.Kom.</strong>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End RSVP Content -->
+  </div>
+  <!-- End Main Content -->
+
+  <!-- Begin Footer -->
+  <div class="footer">
+    <div class="container">
+      <p class="has-text-centered">
+        2027 © Undangan Pernikahan Ayu & Romadhani
+      </p>
+    </div>
+  </div>
+  <!-- End Footer -->
+
+  <!-- Scripts -->
+  <script src="js/menikah.js"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      easing: "ease-out",
+      duration: 800,
+    });
+
+    // Membaca parameter ?to=Nama+Tamu dari URL
+    (function () {
+      var urlParams = new URLSearchParams(window.location.search);
+      var tamu = urlParams.get('to');
+      if (tamu && tamu.trim() !== "") {
+        document.getElementById('nama-tamu').innerText = tamu;
+      }
+    })();
+
+    // Salin Nomor DANA ke Clipboard
+    function salinDana() {
+      var nomor = document.getElementById("nomor-dana").innerText.trim();
+      navigator.clipboard.writeText(nomor).then(function () {
+        var tombol = document.getElementById("teks-tombol-copy");
+        tombol.innerText = "Nomor Tersalin!";
+        setTimeout(function () {
+          tombol.innerText = "Salin Nomor DANA";
+        }, 2500);
+      });
+    }
+
+    // Kontrol Musik Latar (Auto-play saat interaksi pertama + Tombol Play/Pause)
+    var bgMusic = document.getElementById("bg-music");
+    var musicBtn = document.getElementById("music-toggle");
+    var musicIcon = document.getElementById("music-icon");
+    var isMusicStarted = false;
+
+    function playMusic() {
+      bgMusic.play().then(function () {
+        isMusicStarted = true;
+        musicBtn.classList.add("playing");
+        musicIcon.className = "fas fa-music";
+      }).catch(function () {
+        // Menunggu interaksi sentuh/klik pertama dari pengunjung
+      });
+    }
+
+    function toggleMusic() {
+      if (bgMusic.paused) {
+        playMusic();
+      } else {
+        bgMusic.pause();
+        musicBtn.classList.remove("playing");
+        musicIcon.className = "fas fa-pause";
+      }
+    }
+
+    ['click', 'touchstart'].forEach(function (evt) {
+      document.addEventListener(evt, function firstInteraction() {
+        if (!isMusicStarted) {
+          playMusic();
+        }
+      }, {once: true});
+    });
+  </script>
+</body>
+
+</html>
